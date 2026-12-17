@@ -2,6 +2,8 @@
 
 Official distribution / Официальная страница загрузки
 
+[Classic 1.17.5 — описание и загрузка / article & download](docs/Classic_1.17.5_RU_EN.md)
+
 [Downloads / Загрузки](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases)
 
 ## English
@@ -39,6 +41,6 @@ Android: аудио, папки, плейлисты, видео и фотогр�
 Перейдите в Releases, выберите редакцию и скачайте EXE или APK из раздела Assets после публикации. Запустите установщик Windows. На Android при необходимости разрешите установку из доверенного источника и установите APK. Используйте только официальные файлы релизов. Точные системные требования и номера версий будут указаны в соответствующих релизах.
 
 ## Release status / Статус
-Installers are pending upload. / Установщики ожидают загрузки.
+Classic 1.17.5: the public release currently has no installer asset; the EXE is in a draft. / В опубликованном релизе Classic 1.17.5 пока нет установщика; EXE находится в черновике.
 
 This repository is for distribution; source code is not published here. / Репозиторий предназначен для распространения; исходный код здесь не публикуется.
