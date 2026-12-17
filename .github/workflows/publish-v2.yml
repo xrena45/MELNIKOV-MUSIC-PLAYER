@@ -10,12 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Transfer the installer from draft to the published release
+      - name: Update public V2 release description
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          curl -fL --retry 3 -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/octet-stream' -H 'X-GitHub-Api-Version: 2022-11-28' "https://api.github.com/repos/${GITHUB_REPOSITORY}/releases/assets/897085376" -o MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe
-          echo '0298c9dcc638468ded9976726b2b021e72d8b86b69db3f10d65151e7cff23346  MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe' | sha256sum -c -
-          gh release upload desktop-v2.0 MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe --clobber
           gh release edit desktop-v2.0 --title 'MELNIKOV MUSIC PLAYER 2.0 — Windows' --notes-file release-notes/V2_RU_EN.md
