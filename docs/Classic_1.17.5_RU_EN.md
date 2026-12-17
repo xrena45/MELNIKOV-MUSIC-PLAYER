@@ -1,5 +1,7 @@
 # MELNIKOV MUSIC PLAYER Classic 1.17.5
 
+![MELNIKOV MUSIC PLAYER Classic 1.17.5 — оригинальный интерфейс](../assets/Classic_1.17.5_promo.jpg)
+
 **Windows · Classic Edition · LITE**
 
 MELNIKOV MUSIC PLAYER Classic объединяет воспроизведение музыки и видео, управление плейлистом и визуализацию в отдельных окнах. Интерфейс доступен на русском и английском языках.
