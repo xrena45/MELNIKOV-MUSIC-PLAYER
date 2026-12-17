@@ -1,5 +1,9 @@
 # MELNIKOV MUSIC PLAYER 2.0 — Windows
 
+![MELNIKOV MUSIC PLAYER 2.0 — presentation image](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/MELNIKOV_MUSIC_PLAYER_V2_promo.webp)
+
+[Подробная статья с иллюстрацией / Illustrated product article](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/blob/main/docs/Melnikov_Music_Player_2.0_RU_EN.md)
+
 **Русский**
 
 MELNIKOV MUSIC PLAYER 2.0 — мультимедийный проигрыватель с модульными окнами, новым интерфейсом и собственной системой визуализации.
