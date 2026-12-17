@@ -4,6 +4,8 @@ Official distribution / Официальная страница загрузки
 
 [Classic 1.17.5 — описание и загрузка / article & download](docs/Classic_1.17.5_RU_EN.md)
 
+[Melnikov Music Player 2.0 — статья с изображением / product article & download](docs/Melnikov_Music_Player_2.0_RU_EN.md)
+
 [Downloads / Загрузки](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases)
 
 ## English
