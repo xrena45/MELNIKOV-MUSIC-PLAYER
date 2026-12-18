@@ -1,47 +1,24 @@
-# MELNIKOV MUSIC PLAYER 2.0 — Windows
+[![MELNIKOV MUSIC PLAYER 2.0 — Windows](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Windows_2.0.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Windows_2.0.jpg)
 
-![MELNIKOV MUSIC PLAYER 2.0 — presentation image](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/MELNIKOV_MUSIC_PLAYER_V2_promo.webp)
+## [Скачать для Windows / Download for Windows · EXE · 269 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/desktop-v2.0/MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe)
 
-[Подробная статья с иллюстрацией / Illustrated product article](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/blob/main/docs/Melnikov_Music_Player_2.0_RU_EN.md)
+Откройте плейлист рядом с плеером, а видео или визуализацию вынесите в отдельное окно. Размер каждого окна можно менять независимо.
 
-**Русский**
+- Аудио и видео с компьютера, включая музыку в форматах MOD, IT, XM и S3M.
+- Визуализация Melnikov, сменные скины и интерфейс на русском и английском языках.
+- Облако и два скина с тиграми доступны бесплатно. Графитовый скин и расширенные функции входят в PRO.
 
-MELNIKOV MUSIC PLAYER 2.0 — мультимедийный проигрыватель с модульными окнами, новым интерфейсом и собственной системой визуализации.
+**Установка.** Запустите скачанный файл EXE и следуйте инструкциям установщика.
 
-### Возможности
+## English
 
-- Воспроизведение локальной музыки и видео.
-- Независимые окна Playlist, Video и Visualization.
-- Масштабируемый интерфейс, переключение русского и английского языков.
-- Поддержка MOD / IT / XM / S3M.
-- Сменные скины и цветовые темы.
-- Облачные функции и система PRO с отдельной активацией.
+Keep your playlist beside the player and open video or Melnikov Visualisation in a separate window. Resize each window independently. The player supports local audio and video, including MOD, IT, XM and S3M music files. Switch between Russian and English. Cloud features and two tiger skins are free. PRO includes the graphite skin and advanced features.
 
-**Бесплатно:** базовый проигрыватель, облачные функции и оба тигриных скина. **PRO:** дополнительные возможности и графитовый скин. Доступность платных возможностей зависит от активации и версии сборки.
-
-### Скачать
-
-Установщик Windows: **MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe** — в разделе **Assets** ниже.
+**[Download for Windows · EXE · 269 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/desktop-v2.0/MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe)** — Run the downloaded EXE and follow the setup instructions.
 
 ---
 
-**English**
-
-MELNIKOV MUSIC PLAYER 2.0 is a modular Windows multimedia player with a redesigned interface and Melnikov's original visualization system.
-
-### Features
-
-- Local audio and video playback.
-- Independent Playlist, Video and Visualization windows.
-- Scalable interface with Russian and English language selection.
-- MOD / IT / XM / S3M playback support.
-- Custom skins, themes and cloud features.
-- Optional PRO functionality.
-
-**Free:** core player, cloud features and both tiger skins. **PRO:** advanced features and the graphite skin. Paid features are subject to activation and build availability.
-
-### Download
-
-The Windows installer **MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe** appears below under **Assets**.
+`MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe`  
+SHA-256 `0298c9dcc638468ded9976726b2b021e72d8b86b69db3f10d65151e7cff23346`
 
 © 2026 Maksim Melnikov. All rights reserved.
