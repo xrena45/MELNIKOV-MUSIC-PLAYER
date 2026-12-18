@@ -1,0 +1,32 @@
+name: Player distribution
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/distribution.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.event.head_commit.message == 'Restore Classic installer and full resolution banners'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for file in assets/{Android_2.0,Windows_2.0}.jpg; do
+            base64 -d "$file.b64" > "$file"
+            git add "$file"
+            git rm "$file.b64"
+          done
+          echo '779ed84f14dcfe5b3f894897c155a6812a87d55a1595a78cad956c6ce76de087  assets/Windows_2.0.jpg' | sha256sum -c -
+          echo 'e80b97b2d8ebc89292ba2e72a08ec7cfd49b4c6f282fd63a650bbd5fbf38f21d  assets/Android_2.0.jpg' | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m 'Install verified Windows and Android banners'
+          git push origin HEAD:main
+          file=MMP_1175_FULL_Setup.exe
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/897076741" > "$file"
+          echo "9a2bd394e0d8cf3c1d119c02349c965dc969c492c9b84704286b684a9941ca2a  $file" | sha256sum -c -
+          gh release upload classic-v1.17.5 "$file"
