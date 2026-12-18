@@ -1,48 +1,41 @@
 # MELNIKOV MUSIC PLAYER
 
-Official distribution / Официальная страница загрузки
+## Загрузки / Downloads
 
-[Classic 1.17.5 — описание и загрузка / article & download](docs/Classic_1.17.5_RU_EN.md)
+| Версия / Edition | Скачать / Download |
+| --- | --- |
+| [Windows 2.0](docs/Melnikov_Music_Player_2.0_RU_EN.md) | [Скачать для Windows / Download for Windows · EXE · 269 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/desktop-v2.0/MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe) |
+| [Classic 1.17.5](docs/Classic_1.17.5_RU_EN.md) | [Скачать для Windows / Download for Windows · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5/MMP_1175_FULL_Setup.exe) |
+| [Android 2.0](docs/Android_2.0_RU_EN.md) | [Скачать для Android / Download for Android · APK · 95 KB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/android-v2.0/Melnikov_Music_Dream_2.0_6.apk) |
 
-[Melnikov Music Player 2.0 — статья с изображением / product article & download](docs/Melnikov_Music_Player_2.0_RU_EN.md)
+## MELNIKOV MUSIC PLAYER 2.0 — Windows
 
-[Downloads / Загрузки](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases)
+[![MELNIKOV MUSIC PLAYER 2.0 — Windows](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Windows_2.0.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Windows_2.0.jpg)
 
-## English
+### [Скачать для Windows / Download for Windows · EXE · 269 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/desktop-v2.0/MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe)
 
-Melnikov Music Player is a modular multimedia player for Windows and Android.
+[Описание и установка / Overview and installation](docs/Melnikov_Music_Player_2.0_RU_EN.md) · [GitHub Release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/desktop-v2.0)
 
-| Edition | Platform | Distribution |
-|---|---|---|
-| Classic 1.17.5 LITE | Windows | EXE installer |
-| Version 2 | Windows | EXE installer; Free / PRO |
-| Android | Android | APK; Google Play planned |
+## MELNIKOV MUSIC PLAYER Classic 1.17.5 — Windows
 
-Windows: audio and video playback, playlists, equalizer, separate visualization and video windows, Melnikov Visualisation. Version 2 introduces skins and cloud features; PRO availability will be announced separately.
+[![MELNIKOV MUSIC PLAYER Classic 1.17.5 — Windows](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Classic_1.17.5_promo.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Classic_1.17.5_promo.jpg)
 
-Android: audio, folders, playlists, video and photo library, Waves and Dream visualizations, sound settings, playback queue and sleep timer. System audio effects depend on the device.
+### [Скачать для Windows / Download for Windows · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5/MMP_1175_FULL_Setup.exe)
 
-### Installation
-Open Releases, select the edition and download its EXE or APK from Assets when available. Run the Windows installer. On Android, allow installation from the trusted download source if prompted, then install the APK. Download only official release assets. Exact system requirements and version numbers will be provided with each release.
+[Описание и установка / Overview and installation](docs/Classic_1.17.5_RU_EN.md) · [GitHub Release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/classic-v1.17.5)
 
-## Русский
+## MELNIKOV MUSIC PLAYER 2.0 — Android
 
-Melnikov Music Player — модульный мультимедийный плеер для Windows и Android.
+[![MELNIKOV MUSIC PLAYER 2.0 — Android](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Android_2.0.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Android_2.0.jpg)
 
-| Редакция | Платформа | Распространение |
-|---|---|---|
-| Classic 1.17.5 LITE | Windows | Установщик EXE |
-| Версия 2 | Windows | Установщик EXE; Free / PRO |
-| Android | Android | APK; Google Play позднее |
+### [Скачать для Android / Download for Android · APK · 95 KB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/android-v2.0/Melnikov_Music_Dream_2.0_6.apk)
 
-Windows: аудио и видео, плейлисты, эквалайзер, отдельные окна видео и визуализации, Melnikov Visualisation. В версии 2 предусмотрены скины и облачные функции. О доступности PRO будет объявлено отдельно.
+[Описание и установка / Overview and installation](docs/Android_2.0_RU_EN.md) · [GitHub Release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/android-v2.0)
 
-Android: аудио, папки, плейлисты, видео и фотографии, визуализации Waves и Dream, настройки звука, очередь воспроизведения и таймер сна. Системные аудиоэффекты зависят от устройства.
+---
 
-### Установка
-Перейдите в Releases, выберите редакцию и скачайте EXE или APK из раздела Assets после публикации. Запустите установщик Windows. На Android при необходимости разрешите установку из доверенного источника и установите APK. Используйте только официальные файлы релизов. Точные системные требования и номера версий будут указаны в соответствующих релизах.
+Скачивайте установщики EXE и APK по ссылкам выше. Контрольные суммы SHA-256 указаны на страницах релизов. Исходный код плеера в этом репозитории не публикуется.
 
-## Release status / Статус
-Classic 1.17.5: the public release currently has no installer asset; the EXE is in a draft. / В опубликованном релизе Classic 1.17.5 пока нет установщика; EXE находится в черновике.
+Use the EXE and APK links above. SHA-256 checksums are listed on each release page. This repository distributes the player without its source code.
 
-This repository is for distribution; source code is not published here. / Репозиторий предназначен для распространения; исходный код здесь не публикуется.
+© 2026 Maksim Melnikov. All rights reserved.
