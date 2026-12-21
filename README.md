@@ -6,7 +6,14 @@
 | --- | --- |
 | [Windows 2.0](docs/Melnikov_Music_Player_2.0_RU_EN.md) | [Скачать для Windows / Download for Windows · EXE · 269 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/desktop-v2.0/MELNIKOV_MUSIC_PLAYER_2.0_Setup.exe) |
 | [Classic 1.17.5](docs/Classic_1.17.5_RU_EN.md) | [Скачать для Windows / Download for Windows · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5/MMP_1175_FULL_Setup.exe) |
-| [Android 2.0](docs/Android_2.0_RU_EN.md) | [Скачать для Android / Download for Android · APK · 95 KB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/android-v2.0/Melnikov_Music_Dream_2.0_6.apk) |
+| [Melnikov Dream · Android 12+](docs/Dream_Android_RU_EN.md) | [Скачать для Android / Download for Android · APK · 141 KB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/dream-android-19/Melnikov_Dream.apk) |
+| [Melnikov Dream · Debian / Ubuntu](docs/Dream_Linux_RU_EN.md) | [Обзор и изображение / Preview and screenshot](docs/Dream_Linux_RU_EN.md) |
+
+## 21.12.2026 · Обновление / Update
+
+**Melnikov Dream** для Android 12 и новее доступен для скачивания. Впервые показываем версию для Debian и Ubuntu. Она воспроизводит музыку и видео из общего плейлиста в одном компактном окне.
+
+**Melnikov Dream** is available for Android 12 and later. Our first look at the Debian and Ubuntu edition shows how music and video share a single playlist in a compact desktop player.
 
 ## MELNIKOV MUSIC PLAYER 2.0 — Windows
 
@@ -24,18 +31,28 @@
 
 [Описание и установка / Overview and installation](docs/Classic_1.17.5_RU_EN.md) · [GitHub Release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/classic-v1.17.5)
 
-## MELNIKOV MUSIC PLAYER 2.0 — Android
+## Melnikov Dream — Android
 
-[![MELNIKOV MUSIC PLAYER 2.0 — Android](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Android_2.0.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Android_2.0.jpg)
+### [Скачать для Android / Download for Android · APK · 141 KB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/dream-android-19/Melnikov_Dream.apk)
 
-### [Скачать для Android / Download for Android · APK · 95 KB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/android-v2.0/Melnikov_Music_Dream_2.0_6.apk)
+Плейлисты, фото, видео, EQ+ и управление из уведомлений.  
+Playlists, photos, video, EQ+ and playback controls in the notification panel.
 
-[Описание и установка / Overview and installation](docs/Android_2.0_RU_EN.md) · [GitHub Release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/android-v2.0)
+[Описание и установка / Overview and installation](docs/Dream_Android_RU_EN.md) · [GitHub Release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/dream-android-19) · [Предыдущая версия / Previous release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/android-v2.0)
+
+## Melnikov Dream — Debian / Ubuntu
+
+[![Melnikov Dream — Debian / Ubuntu](assets/Dream_Panels.png)](assets/Dream_Panels.png)
+
+Плейлист раскрывается слева. Видео занимает место визуализации, а при переходе к музыке возвращаются волны или сцена Dream. Установщик Linux пока не опубликован.
+
+The playlist opens on the left. Video plays in the visualizer area. Waves or the selected Dream scene returns when the music resumes. The Linux installer is not yet available.
+
+[Возможности и управление / Features and controls](docs/Dream_Linux_RU_EN.md)
 
 ---
 
-Скачивайте установщики EXE и APK по ссылкам выше. Контрольные суммы SHA-256 указаны на страницах релизов. Исходный код плеера в этом репозитории не публикуется.
-
-Use the EXE and APK links above. SHA-256 checksums are listed on each release page. This repository distributes the player without its source code.
+Контрольные суммы SHA-256 опубликованы на страницах релизов.  
+SHA-256 checksums are listed on the release pages.
 
 © 2026 Maksim Melnikov. All rights reserved.
