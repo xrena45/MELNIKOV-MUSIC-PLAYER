@@ -1,0 +1,103 @@
+name: Verify and publish Classic 1.17.5
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/classic-update-1175.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'xrena45/MELNIKOV-MUSIC-PLAYER' && github.event.head_commit.message == 'Verify and publish Classic 1.17.5 Windows update'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases"
+          tag='classic-v1.17.5-update'
+          file='MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe'
+          hash='fa83d93559ae79d1f91ac9228bea7b898280acca324bacee668c8aeb6951cd80'
+          gh api "$api?per_page=100" > releases.json
+          jq -e --arg tag "$tag" 'all(.[]; .draft or .tag_name != $tag)' releases.json >/dev/null
+          jq -e '[.[]|select(.draft and (.assets|length)==1 and .assets[0].size==339571864 and .assets[0].state=="uploaded" and (.assets[0].name|ascii_downcase|endswith(".exe")) and ((.tag_name//"")|test("^(untagged-|$)|1[.]17[.]5|1175";"i")))] | if length==1 then .[0] else error("No unique draft for Classic") end' releases.json > draft.json
+          id=$(jq -r .id draft.json)
+          aid=$(jq -r '.assets[0].id' draft.json)
+          gh api -H 'Accept: application/octet-stream' "$api/assets/$aid" > "$file"
+          echo "$hash  $file" | sha256sum -c -
+          if [[ $(jq -r '.assets[0].name' draft.json) != "$file" ]]; then
+            gh api -X PATCH "$api/assets/$aid" -f name="$file" --silent
+          fi
+          cat > notes.md <<'NOTES'
+          [![MELNIKOV MUSIC PLAYER Classic 1.17.5 — Windows](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Classic_1.17.5_promo.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Classic_1.17.5_promo.jpg)
+          
+          ## [Скачать обновление / Download update · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5-update/MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe)
+          
+          **Обновление от 21 декабря 2026 года.** Для установки и обновления Classic 1.17.5 используется один полный установщик Windows. Отдельный патч не требуется.
+          
+          Слушайте музыку и смотрите видео с компьютера. Плейлист, видео и Melnikov Visualisation открываются в отдельных окнах.
+          
+          - Поиск по плейлисту и управление очередью воспроизведения.
+          - Эквалайзер и спектральная визуализация.
+          - Светлая и тёмная темы, русский и английский интерфейс.
+          
+          **Установка.** Запустите скачанный файл EXE и следуйте инструкциям установщика.
+          
+          ## English
+          
+          **December 21, 2026 update.** Use the full Windows installer for both new installations and updates to Classic 1.17.5. No separate patch is required.
+          
+          Play local music and video with separate windows for the playlist, video and Melnikov Visualisation. Search your playlist, adjust the equalizer and watch the spectrum display. Choose a light or dark theme and switch between English and Russian.
+          
+          **[Download Windows update · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5-update/MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe)** — Run the downloaded EXE and follow the setup instructions.
+          
+          ---
+          
+          `MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe`
+          SHA-256 `fa83d93559ae79d1f91ac9228bea7b898280acca324bacee668c8aeb6951cd80`
+          
+          © 2026 Maksim Melnikov. All rights reserved.
+          
+          [Предыдущий выпуск / Previous release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/classic-v1.17.5)
+          
+          NOTES
+          gh api "$api/$id" | jq -e --argjson aid "$aid" --arg file "$file" '.draft and (.assets|length)==1 and .assets[0].id==$aid and .assets[0].name==$file' >/dev/null
+          gh api -X PATCH "$api/$id" -f tag_name="$tag" -f name='MELNIKOV MUSIC PLAYER Classic 1.17.5 — Windows Update' -F body=@notes.md -F draft=false -F prerelease=false -f make_latest=false --silent
+          curl -fsSL --retry 3 --retry-all-errors "https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/$tag/$file" -o verify.exe
+          echo "$hash  verify.exe" | sha256sum -c -
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/docs/Classic_1.17.5_RU_EN.md" -f message="Document verified Classic 1.17.5 Windows installer" -f sha='1eee7ea360614dd8da63973b4f7b7659edec2f6e' -f content="$(base64 -w0 <<'DOC'
+          # MELNIKOV MUSIC PLAYER Classic 1.17.5 — Windows
+          
+          [![MELNIKOV MUSIC PLAYER Classic 1.17.5 — Windows](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Classic_1.17.5_promo.jpg)](https://raw.githubusercontent.com/xrena45/MELNIKOV-MUSIC-PLAYER/main/assets/Classic_1.17.5_promo.jpg)
+          
+          ## [Скачать обновление / Download update · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5-update/MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe)
+          
+          **Обновление от 21 декабря 2026 года.** Для установки и обновления Classic 1.17.5 используется один полный установщик Windows. Отдельный патч не требуется.
+          
+          Слушайте музыку и смотрите видео с компьютера. Плейлист, видео и Melnikov Visualisation открываются в отдельных окнах.
+          
+          - Поиск по плейлисту и управление очередью воспроизведения.
+          - Эквалайзер и спектральная визуализация.
+          - Светлая и тёмная темы, русский и английский интерфейс.
+          
+          **Установка.** Запустите скачанный файл EXE и следуйте инструкциям установщика.
+          
+          ## English
+          
+          **December 21, 2026 update.** Use the full Windows installer for both new installations and updates to Classic 1.17.5. No separate patch is required.
+          
+          Play local music and video with separate windows for the playlist, video and Melnikov Visualisation. Search your playlist, adjust the equalizer and watch the spectrum display. Choose a light or dark theme and switch between English and Russian.
+          
+          **[Download Windows update · EXE · 340 MB](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/download/classic-v1.17.5-update/MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe)** — Run the downloaded EXE and follow the setup instructions.
+          
+          ---
+          
+          `MELNIKOV_MUSIC_PLAYER_1.17.5_Setup.exe`
+          SHA-256 `fa83d93559ae79d1f91ac9228bea7b898280acca324bacee668c8aeb6951cd80`
+          
+          © 2026 Maksim Melnikov. All rights reserved.
+          
+          [Предыдущий выпуск / Previous release](https://github.com/xrena45/MELNIKOV-MUSIC-PLAYER/releases/tag/classic-v1.17.5)
+          DOC
+          )" --silent
